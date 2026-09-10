@@ -7,15 +7,15 @@
 
 🚀 Features
 
-            ➕ Add a new book (title, author, ISBN)
+            ➕ Add a New book (Title, Author, ISBN)
             
             📖 Borrow a book by ISBN
             
-            🔄 Return a borrowed book
+            🔄 Return a Borrowed book
             
-            ✅ View all available books
+            ✅ View all Available books
             
-            📕 View all borrowed books with borrow dates
+            📕 View all Borrowed books with Borrow dates
 
 
 🛠️ Tech Stack
